@@ -3,7 +3,7 @@ const app = express();
 const port = process.env.PORT || 3000;
 
 app.get('/', (req, res) => {
-  res.json({'message': 'Hello from server v1.0.0'});
+  res.json({'message': 'Hello from server v1.0.1'});
 });
 
 app.listen(port, () => {
